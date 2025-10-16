@@ -1,0 +1,1 @@
+note ("g4 g5 g6 a7 d6 e5 d4 c3 c2").sound("square") .lpf (500) .room(1)
